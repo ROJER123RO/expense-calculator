@@ -28,7 +28,7 @@ def get_gemini_model() -> Any:
     """Cache Gemini AI configuration"""
     try:
         genai.configure(api_key=os.getenv('GEMINI_API_KEY')) # type: ignore
-        model: Any = genai.GenerativeModel('gemini-1.5-flash') # type: ignore
+        model: Any = genai.GenerativeModel('models/gemini-2.5-flash') # type: ignore
         log.info("🤖 Gemini AI configured successfully")
         return model
     except Exception as e:
